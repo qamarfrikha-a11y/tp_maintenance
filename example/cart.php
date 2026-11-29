@@ -43,11 +43,11 @@
                 <?= (int)$item['quantity']; ?>
                 <a href="cart-actions.php?action=add&id=<?= (int)$item['id']; ?>" class="btn btn-sm btn-outline-secondary ms-2">+</a>
             </div>
-            <div class="p-2 border-end fw-bold">GH¢<?= number_format((float)$item['price'], 2); ?></div>
-            <div class="p-2 border-end fw-bold">GH¢<?= number_format(((float)$item['price'] * (int)$item['quantity']), 2); ?></div>
+            <div class="p-2 border-end fw-bold">DT<?= number_format((float)$item['price'], 2); ?></div>
+            <div class="p-2 border-end fw-bold">DT<?= number_format(((float)$item['price'] * (int)$item['quantity']), 2); ?></div>
         </div>
         <?php endforeach; ?>
-        <h3 class="mt-3 float-end">Total: GH¢<?= number_format($cart->sumItems(), 2); ?></h3>
+        <h3 class="mt-3 float-end">Total: DT<?= number_format($cart->sumItems(), 2); ?></h3>
         <div class="clearfix"></div>
         <a href="cart-actions.php?action=clear" class="btn btn-danger mt-2">Vider le panier</a>
 
