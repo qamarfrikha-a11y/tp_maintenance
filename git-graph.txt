@@ -1,0 +1,104 @@
+﻿* e004ccb (HEAD -> chore/verify-final-git-tree, origin/chore/verify-final-git-tree) chore: add final git graph
+*   3413156 (origin/main, origin/HEAD, main) Merge pull request #16 from qamarfrikha-a11y/style/product-card-hover
+|\  
+| * bd88c0f (origin/style/product-card-hover) style:product-card-hover
+* |   02a2014 Merge pull request #15 from qamarfrikha-a11y/ui/currency-tnd
+|\ \  
+| * | 05642aa (origin/ui/currency-tnd, ui/currency-tnd) ui: replace GH┬ó currency with DT
+|/ /  
+* |   ac48187 Merge pull request #14 from qamarfrikha-a11y/feat/cart-increment-button
+|\ \  
+| * | 7c9447d (origin/feat/cart-increment-button, feat/cart-increment-button) feat: add increment (+) button for item quantity in cart
+|/ /  
+* |   320af3e Merge pull request #13 from qamarfrikha-a11y/ui/button-clear-cart
+|\ \  
+| * | 5282386 (origin/ui/button-clear-cart, ui/button-clear-cart) ui: add 'Vider le panier' button in cart.php
+|/ /  
+* |   f17d7ad Merge pull request #12 from qamarfrikha-a11y/feat/action-clear-cart
+|\ \  
+| * \   cd9ca4d (origin/feat/action-clear-cart, feat/action-clear-cart) Merge remote-tracking branch 'origin/main' into feat/action-clear-cart
+| |\ \  
+| |/ /  
+|/| |   
+* | |   63251a6 Merge pull request #11 from qamarfrikha-a11y/data/add-product-mechanical-keyboard
+|\ \ \  
+| |_|/  
+|/| |   
+| * | 20544a5 (origin/data/add-product-mechanical-keyboard) data/add-product-mechanical-keyboard
+* | |   a66b62c Merge pull request #10 from qamarfrikha-a11y/style/product-card-layout
+|\ \ \  
+| |/ /  
+|/| |   
+| * | df14969 (origin/style/product-card-layout) style:product-card-layout
+|/ /  
+| * 9786386 feat: add clear cart action
+|/  
+*   3bd2ec9 Merge pull request #9 from qamarfrikha-a11y/modification-totale-exemple
+|\  
+| * fa7dea6 (origin/modification-totale-exemple) modification totale de exemple
+* |   67fcc94 (feat/remove-one-item) Merge pull request #8 from qamarfrikha-a11y/feat/full-architecture-integration
+|\ \  
+| * \   51c2c06 (origin/feat/full-architecture-integration) Merge branch 'main' into feat/full-architecture-integration
+| |\ \  
+| |/ /  
+|/| |   
+* | |   a9894e0 Merge pull request #6 from qamarfrikha-a11y/feat/full-architecture-integration1
+|\ \ \  
+| * \ \   20b3218 (origin/feat/full-architecture-integration1, feat/full-architecture-integration1) Merge branch 'main' into feat/full-architecture-integration1
+| |\ \ \  
+| |/ / /  
+|/| | |   
+| * | | 3d86da6 feat: integrate full Cart and SessionStorage architecture with example pages
+| | * | 1dcd5f3 Merge pull request #7 from qamarfrikha-a11y/main
+| |/| | 
+| |/ /  
+|/| |   
+* | |   aab5455 Merge pull request #5 from qamarfrikha-a11y/docs/update-readme-team
+|\ \ \  
+| * | | a6fca4f (origin/docs/update-readme-team) docs: add Git organisation section to README
+|/ / /  
+* | |   5fc5e07 Merge pull request #4 from qamarfrikha-a11y/docs/create-readme
+|\ \ \  
+| * | | e0213f4 (origin/docs/create-readme) docs: create project README
+| | |/  
+| |/|   
+* | |   d6107eb Merge pull request #3 from qamarfrikha-a11y/ui/product-count-title
+|\ \ \  
+| * | | f04eba2 (origin/ui/product-count-title) ui: show product count in products title
+| |/ /  
+* | |   7b84217 Merge pull request #2 from qamarfrikha-a11y/data/add-product-5
+|\ \ \  
+| * | | 345b3ba (origin/data/add-product-5) data: add product 5 (ecran 24 pouces )
+* | | | 42d87ed Merge pull request #1 from qamarfrikha-a11y/data/add-product-4
+|\| | | 
+| |/ /  
+|/| |   
+| * | 7fc58d3 (origin/data/add-product-4) data: add product 4 (Cle USB 64Go)
+|/ /  
+| * 27c4f45 feat: integrate full Cart and SessionStorage architecture with example pages
+|/  
+* b288f25 (origin/ui/add-footer) ui: add footer element to storefront page
+* 7232110 (origin/style/footer-style) style: add footer styling
+* 94d3ab9 (origin/style/hover-effect) style: add hover effects on button and product card
+* 2a81a37 (origin/style/primary-button) style: update primary button color
+* bd38c99 (origin/style/background-color) style: change page background color
+* e90b603 feat: add storefront index.php and make shop run locally
+* c5dda8d Fix docblocks
+* 98cd90f Add screenshots
+* 849dcc9 Fix formatting
+* ec8e54b Refactor to interfaces
+* 197c83a Minor refactoring
+* d5a55ad psr-4 autoloading
+* df29e51 Show cart badge only when there items in the cart
+* 2d993e4 Refactor echos to PHP short tags
+* 5986b28 Update README
+* f8c5ee8 Update example application
+* 15e5f6c Update ReadMe
+* 72698c8 Minor cleanup
+* 034bad5 Fix indentation
+* 3871192 Added ignored files
+* 6da0405 Added show method
+* 5d15676 Updated readme file
+* e25ea91 Updated Readme
+* ea207c9 Initial commit
+* 0e5de7f Initial commit
