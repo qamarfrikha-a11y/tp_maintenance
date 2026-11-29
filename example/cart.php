@@ -45,6 +45,9 @@
         </div>
         <?php endforeach; ?>
         <h3 class="mt-3 float-end">Total: GH¢<?= number_format($cart->sumItems(), 2); ?></h3>
+        <div class="clearfix"></div>
+        <a href="cart-actions.php?action=clear" class="btn btn-danger mt-2">Vider le panier</a>
+
         <?php else: ?>
         <div class="mt-4">
             <h4 class="text-center">Your cart is empty!</h4>
