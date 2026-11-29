@@ -49,6 +49,14 @@ return [
         'price' => 120.00,
         'image_url' => '/images/product-1.jpg',
         'description' => 'RGB Mechanical Gaming Keyboard with tactile switches and durable aluminum frame...',
+    ],
+    [
+        'id' => 8,
+        'name' => 'USB-C Multiport Hub',
+        'price' => 45.00,
+        'image_url' => '/images/product-4.jpg',
+        'description' => 'Compact USB-C adapter featuring HDMI 4K output, USB 3.0 ports, and fast charging...',
     ]
+
 
 ];
