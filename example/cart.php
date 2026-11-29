@@ -39,7 +39,10 @@
                     Remove
                 </a>
             </div>
-            <div class="p-2 border-end"><?= (int)$item['quantity']; ?></div>
+            <div class="p-2 border-end">
+                <?= (int)$item['quantity']; ?>
+                <a href="cart-actions.php?action=add&id=<?= (int)$item['id']; ?>" class="btn btn-sm btn-outline-secondary ms-2">+</a>
+            </div>
             <div class="p-2 border-end fw-bold">GH¢<?= number_format((float)$item['price'], 2); ?></div>
             <div class="p-2 border-end fw-bold">GH¢<?= number_format(((float)$item['price'] * (int)$item['quantity']), 2); ?></div>
         </div>
