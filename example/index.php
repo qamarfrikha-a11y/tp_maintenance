@@ -32,7 +32,7 @@
             </div>
             <h2 class="fw-light"><?= htmlspecialchars($product['name']); ?></h2>
             <p><?= htmlspecialchars($product['description']); ?></p>
-            <h5>GH¢<?= number_format((float)$product['price'], 2); ?></h5>
+            <h5>DT<?= number_format((float)$product['price'], 2); ?></h5>
             <a href="cart-actions.php?action=add&id=<?= (int)$product['id']; ?>" class="product-link">
               <span>Add to cart</span>
               <i class="bi bi-chevron-double-right"></i>
