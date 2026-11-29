@@ -12,6 +12,10 @@
     <link rel="stylesheet" href="css/custom.css">
     <title>PHP Shopping Cart Example!</title>
   </head>
+  <footer class="border-top mt-5 py-3 text-center text-muted">
+    <p class="mb-0">TP Maintenance Logicielle &amp; Git — Boutique PHP</p>
+</footer>
+
   <body>
     <div class="container py-5">
         <div class="pb-2 border-bottom d-flex justify-content-between align-items-center">
