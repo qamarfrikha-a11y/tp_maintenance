@@ -20,7 +20,7 @@
 
     <div class="container py-5">
         <div class="pb-2 border-bottom d-flex justify-content-between align-items-center">
-          <h2>Articles Disponibles en Stock<span class="badge bg-primary"><?= count($products); ?></span></h2>
+          <h2>Catalogue des Produits 1 <span class="badge bg-primary"><?= count($products); ?></span></h2>
             <a href="cart.php" class="cart-link text-decoration-none link-dark fw-bold position-relative">
                 <i class="bi bi-cart3"></i>
                 Cart
